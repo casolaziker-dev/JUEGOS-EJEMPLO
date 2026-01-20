@@ -1,0 +1,5 @@
+{
+  "name": "MiniGames Arcade",
+  "description": "A collection of simple, fast-loading minigames for solo play or local 2-player competition, featuring a clean design and an AI commentator powered by Gemini.",
+  "requestFramePermissions": []
+}
